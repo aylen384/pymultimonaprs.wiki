@@ -1,4 +1,4 @@
-|_. Symbol |_. Group / |_. Group \ |
+|_. Symbol |_. Table / |_. Table \ |
 | ! | Triangle w/! | Triangle w/! |
 | " | Rain Cloud | Rain Cloud |
 | # | Digi | DIGI |
